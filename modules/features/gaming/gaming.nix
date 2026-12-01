@@ -7,9 +7,9 @@
       programs.steam = {
         enable = true;
         gamescopeSession.enable = true;
-        extraCompatPackages = with pkgs; [
-          proton-ge-bin
-        ];
+        package = pkgs.steam.override {
+          extraArgs = "-system-composer";
+        };
       };
 
       environment.systemPackages = with pkgs; [

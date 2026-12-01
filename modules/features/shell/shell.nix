@@ -76,6 +76,7 @@ in
 
             pull.rebase = true;
             rebase.autoStash = true;
+            diff.sopsdiffer.textconv = "${pkgs.sops}/bin/sops -d";
           };
 
           signing = {

@@ -10,12 +10,8 @@ in
       photography
       work
       jellyfin
-      trading
+      # trading
     ];
     networking.hostName = hostname;
-
-    homebrew = {
-      enable = true;
-    };
   };
 }

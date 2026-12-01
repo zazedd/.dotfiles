@@ -1,1 +1,2 @@
 configs/nvim/** linguist-vendored
+*.enc.yaml diff=sopsdiffer
