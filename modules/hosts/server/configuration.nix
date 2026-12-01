@@ -23,6 +23,7 @@
 
       sops.defaultSopsFile = ../../../secrets/server.yaml;
       domain = "leoms.dev";
+      time.timeZone = "Europe/Lisbon";
 
       networking = {
         hostName = "xinho";
